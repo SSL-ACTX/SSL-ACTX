@@ -42,9 +42,9 @@ Systems researcher and compiler engineer focused on formal verification, mathema
 ### Key Projects
 
 * **Formal Verification & Compilers**
-  * [`valerie`](https://github.com/SSL-ACTX/valerie) — Formally verified compiler toolchain and multi-arch machine semantics in F* and Pulse separation logic.
-  * [`shuangning`](https://github.com/SSL-ACTX/shuangning) — Formally verified 2-adic cryptographic permutation and 384-bit Adelic AEAD duplex (F*, Pulse, Vale).
+  * [`Causm`](https://github.com/SSL-ACTX/causm-v2) — A statically verified, ahead-of-time systems programming language targeting F* and native Pulse separation logic.
   * [`lirien`](https://github.com/SSL-ACTX/Lirien) — SMT-verifying (Z3) JIT compiler for Python enforcing path-aware liquid refinement types via Cranelift.
+  * Etc... 😴
 
 * **Systems & Distributed Runtimes**
   * [`iris`](https://github.com/SSL-ACTX/Iris) — Hybrid distributed actor runtime fabric with cooperative reduction-based scheduling.
