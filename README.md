@@ -42,7 +42,7 @@ Systems researcher and compiler engineer focused on formal verification, mathema
 ### Key Projects
 
 * **Formal Verification & Compilers**
-  * [`Causm`](https://github.com/SSL-ACTX/causm-v2) — A statically verified, ahead-of-time systems programming language targeting F* and native Pulse separation logic.
+  * [`Causm`](https://github.com/SSL-ACTX/causm-v2) — A statically verified, ahead-of-time systems programming language targeting F* and native Pulse separation logic. (Written in F*)
   * [`lirien`](https://github.com/SSL-ACTX/Lirien) — SMT-verifying (Z3) JIT compiler for Python enforcing path-aware liquid refinement types via Cranelift.
   * Etc... 😴
 
