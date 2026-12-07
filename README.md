@@ -48,6 +48,7 @@ Systems researcher and compiler engineer focused on formal verification, mathema
 
 * **Systems & Distributed Runtimes**
   * [`iris`](https://github.com/SSL-ACTX/Iris) — Hybrid distributed actor runtime fabric with cooperative reduction-based scheduling.
+  * [`Ravel`](https://github.com/SSL-ACTX/ravel) — A content-addressed, effect-driven build system implemented in OCaml 5.
   * [`ruri`](https://github.com/SSL-ACTX/ruri) — Pure-Rust wireless ADB implementation with `seccomp-bpf` syscall virtualization.
   * [`ship`](https://github.com/SSL-ACTX/ship-pm) — Sandboxed prebuilt binary package manager with target-specific patching and rollback.
 
